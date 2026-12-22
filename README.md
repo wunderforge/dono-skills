@@ -2,7 +2,7 @@
 
 [![SkillSpector](https://github.com/wunderforge/dono-skills/actions/workflows/skillspector.yml/badge.svg)](https://github.com/wunderforge/dono-skills/actions/workflows/skillspector.yml)
 
-A categorized collection of agent skills for Chinese poetry and video direction.
+A collection of agent skills for creative work, research, and commercial decisions.
 
 ## 目录 / Catalog
 
@@ -43,6 +43,10 @@ The exact installable directory is [media/video/ogilvideo-local](https://github.
 Example: `用 ogilvideo-local 为创业大赛设计 60 秒开场 pitch，给出旁白、逐镜头表、即梦提示词和素材缺口，结尾衔接现场路演。`
 
 This is a written direction workflow adapted from Ogilvideo, with no bundled executable scripts or required API credentials. Media generation and inspection use the tools available to the agent. The BN film reference is a project brief, not independently verified evidence; replace its product facts and audience when adapting it to another project. The upstream MIT license is retained in the skill directory.
+
+## Founder Coach Plugin / 创业教练
+
+[Founder Coach](plugins/founder-coach/README.md) helps founders spot a credible opening, win real commitments, and use each win to make the next easier. See its install guide for the Codex marketplace commands, or open the [standalone Skill](plugins/founder-coach/skills/founder-coach/SKILL.md).
 
 ## Security checks
 

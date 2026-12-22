@@ -1,0 +1,20 @@
+{
+  "name": "dono-skills",
+  "interface": {
+    "displayName": "Dono's Skills"
+  },
+  "plugins": [
+    {
+      "name": "founder-coach",
+      "source": {
+        "source": "local",
+        "path": "./plugins/founder-coach"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
