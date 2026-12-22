@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "exploration",
+  "version": "0.1.0",
+  "description": "Explore a question, design a decision or distill an existing document for its intended audience.",
+  "repository": "https://github.com/wunderforge/dono-skills",
+  "keywords": [
+    "discovery",
+    "concept-design",
+    "distill",
+    "editing",
+    "evaluation"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Exploration",
+        "shortDescription": "Explore a question or refine an existing document.",
+        "longDescription": "Work through alternatives, keep design reasoning separate from instructions and test the result. Use Distill independently for faithful editing.",
+        "developerName": "Dono's Skills",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "一起探索这个想法，先找出哪条假设最值得验证。",
+          "用 Distill 精简这份操作指南，保留例外条件和责任人。",
+          "Compare these designs and propose one test that could change the decision."
+        ]
+      }
+    }
+  }
+}

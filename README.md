@@ -48,6 +48,10 @@ This is a written direction workflow adapted from Ogilvideo, with no bundled exe
 
 [Founder Coach](plugins/founder-coach/README.md) helps founders spot a credible opening, win real commitments, and use each win to make the next easier. See its install guide for the Codex marketplace commands, or open the [standalone Skill](plugins/founder-coach/skills/founder-coach/SKILL.md).
 
+## Exploration Plugin / 探索与提炼
+
+[Exploration](plugins/exploration/README.md) helps you explore ideas, compare designs and plan a test. Use [Distill](plugins/exploration/skills/distill/SKILL.md) independently to edit existing documents while preserving decisions, evidence and exceptions.
+
 ## Security checks
 
 Every push and pull request runs `.github/workflows/skillspector.yml`; manual runs are also available.
