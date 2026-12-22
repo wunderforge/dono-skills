@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "founder-coach",
+  "version": "0.1.0",
+  "description": "An AI founder coach for finding, winning, and compounding high-value commercial opportunities.",
+  "repository": "https://github.com/wunderforge/dono-skills",
+  "keywords": [
+    "entrepreneurship",
+    "customer-validation",
+    "go-to-market",
+    "founder"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Founder Coach",
+        "shortDescription": "Find, win, and compound commercial opportunities.",
+        "longDescription": "Choose where to compete, test or close with real buyers, and turn a first sale into a repeatable advantage.",
+        "developerName": "Dono's Skills",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "我有两个创业机会抢同一段时间，该押哪个？",
+          "A buyer with a budget closes their vendor shortlist on Friday. How do I win a paid pilot?"
+        ]
+      }
+    }
+  }
+}
